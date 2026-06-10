@@ -108,15 +108,31 @@ const oleksandr = {
 
 ---
 
-### 📊 GitHub in numbers
+### ☕ Fuel the code
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&title_color=45b8d8&icon_color=45b8d8&text_color=9f9f9f&bg_color=00000000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&title_color=45b8d8&text_color=9f9f9f&bg_color=00000000" />
+  <i>Every great UI runs on caffeine. If my work helped or inspired you —<br/>
+  a coffee keeps the shaders compiling and the commits flowing.</i>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=00000000&ring=45b8d8&fire=45b8d8&currStreakLabel=45b8d8" />
+  <a href="https://www.buymeacoffee.com/sanio17">
+    <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/source.gif" width="240" />
+  </a>
+  &nbsp;
+  <a href="https://www.buymeacoffee.com/sanio17">
+    <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/source.gif" width="240" />
+  </a>
+  &nbsp;
+  <a href="https://www.buymeacoffee.com/sanio17">
+    <img src="https://media.giphy.com/media/Vuw9m5wXviFIQ/source.gif" width="240" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/sanio17">
+    <img src="https://img.shields.io/badge/Buy_me_a_coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" />
+  </a>
 </p>
 
 ---
