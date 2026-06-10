@@ -97,17 +97,6 @@ const oleksandr = {
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What it is | Built with |
-|---|---|---|
-| 🧴 **Fragranza** | An interactive 3D perfume catalogue — browse fragrances as objects you can spin in WebGL | `R3F` · `Three.js` · `drei` |
-| 🗿 **3D Model Generator** | Type a prompt → get a 3D model. AI-to-mesh pipeline wired to the Tripo3D API | `Next.js` · `R3F` · `Tripo3D API` |
-| 🚕 **Drive** | A ride-hailing demo with live maps, address autocomplete & validated routing | `Next.js 14` · `Mapbox GL` · `Clerk` |
-| ⚡ **Fuzzie** | A no-code automation SaaS — drag-and-drop workflows connecting Drive / Slack / Discord / Notion | `Next.js 15` · `React Flow` · `Stripe` |
-
----
-
 ### ☕ Fuel the code
 
 <p align="center">
