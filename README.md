@@ -136,7 +136,7 @@ const oleksandr = {
 ### 🤝 Let's connect
 
 <p align="center">
-  <a href="https://portfolio-krasulia.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-45b8d8?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://portfolio-v3-blond-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-45b8d8?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="mailto:krasulazr@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.buymeacoffee.com/sanio17"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" /></a>
 </p>
