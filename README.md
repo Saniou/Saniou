@@ -109,7 +109,7 @@ const oleksandr = {
   </tr>
   <tr>
     <td width="190"><b>REAL-TIME, MAPS & CHARTS</b></td>
-    <td><img src="https://img.shields.io/badge/WebSockets_%2F_Socket.io-110d0b?style=flat-square&logo=socketdotio&logoColor=F6F0E8" alt="WebSockets / Socket.io" /> <img src="https://img.shields.io/badge/Mapbox_GL-110d0b?style=flat-square&logo=mapbox&logoColor=F6F0E8" alt="Mapbox GL" /> <img src="https://img.shields.io/badge/React_Flow-110d0b?style=flat-square" alt="React Flow" /> <img src="https://img.shields.io/badge/Recharts-110d0b?style=flat-square" alt="Recharts" /> <img src="https://img.shields.io/badge/Lightweight_Charts-110d0b?style=flat-square&logo=tradingview&logoColor=F6F0E8" alt="Lightweight Charts" /> <img src="https://img.shields.io/badge/Stream_Chat_%2F_Video-110d0b?style=flat-square" alt="Stream Chat / Video" /></td>
+    <td><img src="https://img.shields.io/badge/WebSockets_%2F_Socket.io-110d0b?style=flat-square&logo=socketdotio&logoColor=F6F0E8" alt="WebSockets / Socket.io" /> <img src="https://img.shields.io/badge/Mapbox_GL-110d0b?style=flat-square&logo=mapbox&logoColor=F6F0E8" alt="Mapbox GL" /> <img src="https://img.shields.io/badge/Leaflet-110d0b?style=flat-square&logo=leaflet&logoColor=F6F0E8" alt="Leaflet" /> <img src="https://img.shields.io/badge/React_Flow-110d0b?style=flat-square" alt="React Flow" /> <img src="https://img.shields.io/badge/Recharts-110d0b?style=flat-square" alt="Recharts" /> <img src="https://img.shields.io/badge/Lightweight_Charts-110d0b?style=flat-square&logo=tradingview&logoColor=F6F0E8" alt="Lightweight Charts" /> <img src="https://img.shields.io/badge/Stream_Chat_%2F_Video-110d0b?style=flat-square" alt="Stream Chat / Video" /></td>
   </tr>
   <tr>
     <td width="190"><b>AUTH, PAYMENTS & CMS (CLIENT SIDE)</b></td>
@@ -159,10 +159,10 @@ const oleksandr = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Saniou/skate-ok"><img src="./assets/projects/suburbia.webp" /></a>
-      <h4>SUBURBIA <sub>— 3D Skateboard Configurator</sub></h4>
-      <sub>Headless-CMS skate brand site with a real-time 3D board customizer, physics-driven sticker animations and GSAP scroll scenes.</sub><br/><br/>
-      <code>Next.js 15</code> <code>React Three Fiber</code> <code>Prismic</code> <code>GSAP</code> <code>Matter.js</code><br/><br/><a href="https://github.com/Saniou/skate-ok"><b>source ↗</b></a>
+      <a href="https://github.com/Kilovator/skaterok"><img src="./assets/projects/sket-ok.webp" /></a>
+      <h4>SKET-OK <sub>— Skate Shop & 3D Board Builder</sub></h4>
+      <sub>Full skate e-commerce: a real-time 3D board builder with saved builds, cart and checkout, email-code sign-in, a map of skate spots, a staff POS terminal and an admin panel, in three languages.</sub><br/><br/>
+      <code>Next.js 15</code> <code>React Three Fiber</code> <code>Prisma</code> <code>Leaflet</code> <code>GSAP</code> <code>Matter.js</code><br/><br/><a href="https://github.com/Kilovator/skaterok"><b>source ↗</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/NextJS-Margelo-Clone"><img src="./assets/projects/margelo.webp" /></a>
