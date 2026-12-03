@@ -159,10 +159,10 @@ const oleksandr = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kilovator/skaterok"><img src="./assets/projects/sket-ok.webp" /></a>
+      <a href="https://github.com/Saniou/skate-ok"><img src="./assets/projects/sket-ok.webp" /></a>
       <h4>SKET-OK <sub>— Skate Shop & 3D Board Builder</sub></h4>
       <sub>Full skate e-commerce: a real-time 3D board builder with saved builds, cart and checkout, email-code sign-in, a map of skate spots, a staff POS terminal and an admin panel, in three languages.</sub><br/><br/>
-      <code>Next.js 15</code> <code>React Three Fiber</code> <code>Prisma</code> <code>Leaflet</code> <code>GSAP</code> <code>Matter.js</code><br/><br/><a href="https://github.com/Kilovator/skaterok"><b>source ↗</b></a>
+      <code>Next.js 15</code> <code>React Three Fiber</code> <code>Prisma</code> <code>Leaflet</code> <code>GSAP</code> <code>Matter.js</code><br/><br/><a href="https://github.com/Saniou/skate-ok"><b>source ↗</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/NextJS-Margelo-Clone"><img src="./assets/projects/margelo.webp" /></a>
