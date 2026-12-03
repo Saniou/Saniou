@@ -5,12 +5,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Anton&size=28&duration=2800&pause=900&color=F6F0E8&background=110D0B00&center=true&vCenter=true&width=900&height=48&lines=I+TURN+%3CDIV%3ES+INTO+EXPERIENCES;REACT+THREE+FIBER+%2F+WEBGL;NEXT.JS+%2F+SAAS+%2F+MOBILE;IT+HAS+TO+FEEL+RIGHT+IN+THE+HAND" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Anton&size=28&duration=2800&pause=900&color=F6F0E8&background=110D0B00&center=true&vCenter=true&width=900&height=48&lines=FRONTEND+ENGINEER;I+TURN+%3CDIV%3ES+INTO+EXPERIENCES;REACT+%2F+NEXT.JS+%2F+TYPESCRIPT;3D+%2F+MOTION+%2F+INTERFACES+THAT+FEEL+RIGHT" alt="typing" />
 </p>
 
 <p align="center">
   <a href="https://portfolio-v3-blond-tau.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-110d0b?style=for-the-badge&logo=vercel&logoColor=F6F0E8" /></a>
-  <img src="https://img.shields.io/badge/OPEN_TO-FRONTEND_%2F_R3F_ROLES-F6F0E8?style=for-the-badge&labelColor=110d0b" />
+  <img src="https://img.shields.io/badge/ROLE-FRONTEND_ENGINEER-F6F0E8?style=for-the-badge&labelColor=110d0b" />
   <img src="https://img.shields.io/badge/BASED_IN-UKRAINE_🇺🇦-F6F0E8?style=for-the-badge&labelColor=110d0b" />
   <a href="mailto:krasulazr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-110d0b?style=for-the-badge&logo=gmail&logoColor=F6F0E8" /></a>
 </p>
@@ -19,74 +19,112 @@
 
 ## ✦ ABOUT
 
-> **I'm Oleksandr.** I turn ideas into *3D worlds*, *real-time* products and *mobile* apps that feel alive in the hand — from the first sketch to the last pixel in production.
-> **10 shipped projects, one rule: it has to feel right.**
+> **I'm Oleksandr, a frontend engineer.** I build interfaces people remember: fast, accessible, animated with intent — from pixel-perfect product UI to real-time 3D in the browser.
+> **10 shipped frontends, one rule: it has to feel right.**
 
 ```ts
 const oleksandr = {
   role: "Frontend Engineer",
   base: "Ukraine 🇺🇦",
   school: "Hillel IT-school — Frontend Pro",
-  experience: ["Ukrposhta — parcel tracking", "Fozzy Group — energy dashboards"],
-  builds: ["3D worlds", "real-time products", "mobile apps"],
-  stack: ["React Three Fiber", "Next.js", "TypeScript", "Expo"],
+  core: ["React 19", "Next.js (App Router)", "TypeScript", "Tailwind CSS"],
+  loves: ["motion design in code", "WebGL / React Three Fiber", "design systems"],
+  experience: ["Ukrposhta — parcel tracking UI", "Fozzy Group — energy dashboards"],
   currently: "a startup organizer / planner — shipping as a Chrome extension",
   rule: "it has to feel right in the hand",
 };
 ```
 
-## ✦ WHAT I CAN DO
+## ✦ FRONTEND CRAFT
 
-| | | |
-|:--|:--|:--|
-| **01** | **3D & MOTION** | Three.js / React Three Fiber scenes, GSAP scroll stories, physics and shaders that make a page feel like a place. <br/><sub><i>Iris Neo · Suburbia · my portfolio</i></sub> |
-| **02** | **PRODUCT & SAAS** | Auth, billing, dashboards and visual editors — the boring-critical parts done right, so the product can grow. <br/><sub><i>Fuzzie · Drive · Margelo</i></sub> |
-| **03** | **MOBILE** | Expo and React Native apps with chat, video calls, gamification and offline-first data. <br/><sub><i>StudyBuddy · LifeQuest · LangUp</i></sub> |
-| **04** | **REAL-TIME & APIS** | WebSockets, OAuth and third-party platforms: Spotify, Mapbox, Stream, Stripe, Notion, Slack. <br/><sub><i>Musify · Glyphfall · Fuzzie</i></sub> |
-| **05** | **INTERFACES THAT FEEL RIGHT** | Responsive layouts, design tokens, light & dark themes, accessibility and Lighthouse-level performance. <br/><sub><i>every project</i></sub> |
+<table>
+  <tr>
+    <td width="60" valign="top"><h3>01</h3></td>
+    <td><b>ARCHITECTURE</b><br/>
+      <sub>Next.js App Router with Server Components, SSR / SSG / ISR, route handlers and middleware · strict TypeScript and typed data layers · feature-based folders, reusable hooks and components · code-splitting and lazy routes.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>02</h3></td>
+    <td><b>DESIGN SYSTEMS & UI</b><br/>
+      <sub>Semantic design tokens in Tailwind v4 · shadcn/ui on Radix primitives with CVA variants · light & dark themes with View Transitions · fluid, mobile-first layouts that hold from 320px to ultrawide · pixel-perfect Figma handoff.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>03</h3></td>
+    <td><b>MOTION</b><br/>
+      <sub>GSAP timelines + ScrollTrigger scroll stories · Lenis smooth scroll · split-text and clip-mask reveals · FLIP shared-element transitions · odometer / marquee loops · Framer Motion and Reanimated on mobile · always respecting <code>prefers-reduced-motion</code>.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>04</h3></td>
+    <td><b>3D & WEBGL</b><br/>
+      <sub>React Three Fiber + drei scenes · glTF models compressed with Draco / WebP (27&nbsp;MB → 1.4&nbsp;MB) · pointer-driven interactivity, environment lighting and shadows · randomised materials · Matter.js physics · interactive 3D product configurators.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>05</h3></td>
+    <td><b>STATE, DATA & FORMS</b><br/>
+      <sub>Zustand and Context for client state · TanStack Query for server cache and optimistic UI · React Hook Form + Zod validation · validated address autocomplete · loading, empty and error states designed, not forgotten.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>06</h3></td>
+    <td><b>REAL-TIME & INTEGRATIONS</b><br/>
+      <sub>WebSocket / Socket.io clients · Mapbox GL live routes · React Flow visual editors · Recharts and Lightweight Charts · auth flows with Clerk / NextAuth · Stripe checkout · Spotify, Notion, Stream and OpenAI on the client.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>07</h3></td>
+    <td><b>PERFORMANCE & ACCESSIBILITY</b><br/>
+      <sub>Lighthouse-driven tuning · WebP images, font preloading, lazy 3D · no layout shift from late fonts · semantic HTML, ARIA and keyboard support · SEO with the Next.js Metadata API.</sub></td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>08</h3></td>
+    <td><b>BEYOND THE BROWSER</b><br/>
+      <sub>Expo Router + NativeWind mobile apps with chat, video calls and gamification · Electron desktop builds · Turborepo monorepos sharing UI between web and mobile.</sub></td>
+  </tr>
+</table>
 
-## ✦ SERVICES
+## ✦ TECH STACK
 
-<details open>
-  <summary><b>01 &nbsp;FRONTEND DEVELOPMENT</b></summary>
-  <br/>
-  <sub>I build scalable, responsive, and high-performance frontend applications using modern frameworks like React and Next.js. My focus is on clean architecture, reusable components, and intuitive user experience.</sub>
-  <ul>
-    <li><b>React & Next.js</b> <sub>(SPA/SSR, App Router, Server Components)</sub></li>
-    <li><b>TypeScript & State Management</b> <sub>(Type safety, Redux Toolkit, Context API)</sub></li>
-    <li><b>UI/UX Engineering</b> <sub>(Tailwind CSS, Material UI, Figma Integration)</sub></li>
-  </ul>
-</details>
-<details>
-  <summary><b>02 &nbsp;BACKEND INTEGRATION</b></summary>
-  <br/>
-  <sub>Although I specialize in frontend, I integrate seamlessly with backend services using REST APIs and authentication systems. I also build light Node.js/Express services when needed.</sub>
-  <ul>
-    <li><b>REST API Integration</b> <sub>(CRUD, Pagination, Auth, Clerk, NextAuth)</sub></li>
-    <li><b>Backend Services</b> <sub>(Node.js, Express, MongoDB, PostgreSQL)</sub></li>
-    <li><b>Fullstack Deployment</b> <sub>(Vercel, MongoDB Atlas, NeonDB, Environment Setup)</sub></li>
-  </ul>
-</details>
-<details>
-  <summary><b>03 &nbsp;PERFORMANCE & OPTIMIZATION</b></summary>
-  <br/>
-  <sub>I ensure fast load times and smooth interaction across all devices. From performance tuning to SEO-friendly SSR setups, I focus on measurable results.</sub>
-  <ul>
-    <li><b>Lighthouse Optimization</b> <sub>(Lazy loading, Code splitting, Vite/Webpack)</sub></li>
-    <li><b>SEO & SSR</b> <sub>(Next.js Metadata API, Structured Data)</sub></li>
-    <li><b>Code Quality</b> <sub>(ESLint, Prettier, Refactoring, Testing)</sub></li>
-  </ul>
-</details>
-<details>
-  <summary><b>04 &nbsp;PROJECT EXPERIENCE</b></summary>
-  <br/>
-  <sub>I’ve built projects for real businesses and initiatives—from parcel tracking at Ukrposhta to energy dashboards at Fozzy Group. I also create well-documented pet projects to experiment with new technologies.</sub>
-  <ul>
-    <li><b>Enterprise Apps</b> <sub>(E-commerce, Parcel Tracking, Internal Portals)</sub></li>
-    <li><b>Dashboards & Data Viz</b> <sub>(Real-time Analytics with React + API data)</sub></li>
-    <li><b>Personal Projects</b> <sub>(Uber Clone, AI Chatbot, Portfolio Site)</sub></li>
-  </ul>
-</details>
+<table>
+  <tr>
+    <td width="190"><b>LANGUAGES</b></td>
+    <td><img src="https://img.shields.io/badge/TypeScript-110d0b?style=flat-square&logo=typescript&logoColor=F6F0E8" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-110d0b?style=flat-square&logo=javascript&logoColor=F6F0E8" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-110d0b?style=flat-square&logo=html5&logoColor=F6F0E8" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-110d0b?style=flat-square&logo=css&logoColor=F6F0E8" alt="CSS3" /> <img src="https://img.shields.io/badge/GLSL-110d0b?style=flat-square&logo=opengl&logoColor=F6F0E8" alt="GLSL" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>FRAMEWORKS</b></td>
+    <td><img src="https://img.shields.io/badge/React_19-110d0b?style=flat-square&logo=react&logoColor=F6F0E8" alt="React 19" /> <img src="https://img.shields.io/badge/Next.js_16-110d0b?style=flat-square&logo=nextdotjs&logoColor=F6F0E8" alt="Next.js 16" /> <img src="https://img.shields.io/badge/App_Router_%2F_RSC-110d0b?style=flat-square&logo=nextdotjs&logoColor=F6F0E8" alt="App Router / RSC" /> <img src="https://img.shields.io/badge/Vite-110d0b?style=flat-square&logo=vite&logoColor=F6F0E8" alt="Vite" /> <img src="https://img.shields.io/badge/React_Native-110d0b?style=flat-square&logo=react&logoColor=F6F0E8" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-110d0b?style=flat-square&logo=expo&logoColor=F6F0E8" alt="Expo" /> <img src="https://img.shields.io/badge/Electron-110d0b?style=flat-square&logo=electron&logoColor=F6F0E8" alt="Electron" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>STYLING & UI</b></td>
+    <td><img src="https://img.shields.io/badge/Tailwind_CSS_v4-110d0b?style=flat-square&logo=tailwindcss&logoColor=F6F0E8" alt="Tailwind CSS v4" /> <img src="https://img.shields.io/badge/shadcn%2Fui-110d0b?style=flat-square&logo=shadcnui&logoColor=F6F0E8" alt="shadcn/ui" /> <img src="https://img.shields.io/badge/Radix_UI-110d0b?style=flat-square&logo=radixui&logoColor=F6F0E8" alt="Radix UI" /> <img src="https://img.shields.io/badge/CVA-110d0b?style=flat-square" alt="CVA" /> <img src="https://img.shields.io/badge/NativeWind-110d0b?style=flat-square&logo=tailwindcss&logoColor=F6F0E8" alt="NativeWind" /> <img src="https://img.shields.io/badge/Sass-110d0b?style=flat-square&logo=sass&logoColor=F6F0E8" alt="Sass" /> <img src="https://img.shields.io/badge/Styled_Components-110d0b?style=flat-square&logo=styledcomponents&logoColor=F6F0E8" alt="Styled Components" /> <img src="https://img.shields.io/badge/Lucide-110d0b?style=flat-square&logo=lucide&logoColor=F6F0E8" alt="Lucide" /> <img src="https://img.shields.io/badge/Iconify-110d0b?style=flat-square&logo=iconify&logoColor=F6F0E8" alt="Iconify" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>MOTION</b></td>
+    <td><img src="https://img.shields.io/badge/GSAP_%2B_ScrollTrigger-110d0b?style=flat-square&logo=greensock&logoColor=F6F0E8" alt="GSAP + ScrollTrigger" /> <img src="https://img.shields.io/badge/Framer_Motion_%2F_Motion-110d0b?style=flat-square&logo=framer&logoColor=F6F0E8" alt="Framer Motion / Motion" /> <img src="https://img.shields.io/badge/Lenis-110d0b?style=flat-square" alt="Lenis" /> <img src="https://img.shields.io/badge/Reanimated-110d0b?style=flat-square&logo=react&logoColor=F6F0E8" alt="Reanimated" /> <img src="https://img.shields.io/badge/View_Transitions_API-110d0b?style=flat-square" alt="View Transitions API" /> <img src="https://img.shields.io/badge/tsParticles-110d0b?style=flat-square" alt="tsParticles" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>3D & WEBGL</b></td>
+    <td><img src="https://img.shields.io/badge/Three.js-110d0b?style=flat-square&logo=threedotjs&logoColor=F6F0E8" alt="Three.js" /> <img src="https://img.shields.io/badge/React_Three_Fiber-110d0b?style=flat-square&logo=react&logoColor=F6F0E8" alt="React Three Fiber" /> <img src="https://img.shields.io/badge/drei-110d0b?style=flat-square" alt="drei" /> <img src="https://img.shields.io/badge/maath-110d0b?style=flat-square" alt="maath" /> <img src="https://img.shields.io/badge/Matter.js-110d0b?style=flat-square" alt="Matter.js" /> <img src="https://img.shields.io/badge/glTF_%2F_Draco-110d0b?style=flat-square" alt="glTF / Draco" /> <img src="https://img.shields.io/badge/Blender-110d0b?style=flat-square&logo=blender&logoColor=F6F0E8" alt="Blender" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>STATE, DATA & FORMS</b></td>
+    <td><img src="https://img.shields.io/badge/Zustand-110d0b?style=flat-square" alt="Zustand" /> <img src="https://img.shields.io/badge/TanStack_Query-110d0b?style=flat-square&logo=reactquery&logoColor=F6F0E8" alt="TanStack Query" /> <img src="https://img.shields.io/badge/React_Context-110d0b?style=flat-square&logo=react&logoColor=F6F0E8" alt="React Context" /> <img src="https://img.shields.io/badge/React_Hook_Form-110d0b?style=flat-square&logo=reacthookform&logoColor=F6F0E8" alt="React Hook Form" /> <img src="https://img.shields.io/badge/Zod-110d0b?style=flat-square&logo=zod&logoColor=F6F0E8" alt="Zod" /> <img src="https://img.shields.io/badge/Axios-110d0b?style=flat-square&logo=axios&logoColor=F6F0E8" alt="Axios" /> <img src="https://img.shields.io/badge/date--fns-110d0b?style=flat-square&logo=datefns&logoColor=F6F0E8" alt="date-fns" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>REAL-TIME, MAPS & CHARTS</b></td>
+    <td><img src="https://img.shields.io/badge/WebSockets_%2F_Socket.io-110d0b?style=flat-square&logo=socketdotio&logoColor=F6F0E8" alt="WebSockets / Socket.io" /> <img src="https://img.shields.io/badge/Mapbox_GL-110d0b?style=flat-square&logo=mapbox&logoColor=F6F0E8" alt="Mapbox GL" /> <img src="https://img.shields.io/badge/React_Flow-110d0b?style=flat-square" alt="React Flow" /> <img src="https://img.shields.io/badge/Recharts-110d0b?style=flat-square" alt="Recharts" /> <img src="https://img.shields.io/badge/Lightweight_Charts-110d0b?style=flat-square&logo=tradingview&logoColor=F6F0E8" alt="Lightweight Charts" /> <img src="https://img.shields.io/badge/Stream_Chat_%2F_Video-110d0b?style=flat-square" alt="Stream Chat / Video" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>AUTH, PAYMENTS & CMS (CLIENT SIDE)</b></td>
+    <td><img src="https://img.shields.io/badge/Clerk-110d0b?style=flat-square&logo=clerk&logoColor=F6F0E8" alt="Clerk" /> <img src="https://img.shields.io/badge/NextAuth-110d0b?style=flat-square&logo=auth0&logoColor=F6F0E8" alt="NextAuth" /> <img src="https://img.shields.io/badge/Stripe-110d0b?style=flat-square&logo=stripe&logoColor=F6F0E8" alt="Stripe" /> <img src="https://img.shields.io/badge/Prismic-110d0b?style=flat-square&logo=prismic&logoColor=F6F0E8" alt="Prismic" /> <img src="https://img.shields.io/badge/Uploadcare-110d0b?style=flat-square" alt="Uploadcare" /> <img src="https://img.shields.io/badge/Notion_API-110d0b?style=flat-square&logo=notion&logoColor=F6F0E8" alt="Notion API" /> <img src="https://img.shields.io/badge/Spotify_API-110d0b?style=flat-square&logo=spotify&logoColor=F6F0E8" alt="Spotify API" /> <img src="https://img.shields.io/badge/OpenAI_API-110d0b?style=flat-square" alt="OpenAI API" /></td>
+  </tr>
+  <tr>
+    <td width="190"><b>QUALITY & TOOLING</b></td>
+    <td><img src="https://img.shields.io/badge/ESLint-110d0b?style=flat-square&logo=eslint&logoColor=F6F0E8" alt="ESLint" /> <img src="https://img.shields.io/badge/Prettier-110d0b?style=flat-square&logo=prettier&logoColor=F6F0E8" alt="Prettier" /> <img src="https://img.shields.io/badge/Jest-110d0b?style=flat-square&logo=jest&logoColor=F6F0E8" alt="Jest" /> <img src="https://img.shields.io/badge/Sentry-110d0b?style=flat-square&logo=sentry&logoColor=F6F0E8" alt="Sentry" /> <img src="https://img.shields.io/badge/Turborepo-110d0b?style=flat-square&logo=turborepo&logoColor=F6F0E8" alt="Turborepo" /> <img src="https://img.shields.io/badge/Git-110d0b?style=flat-square&logo=git&logoColor=F6F0E8" alt="Git" /> <img src="https://img.shields.io/badge/Vercel-110d0b?style=flat-square&logo=vercel&logoColor=F6F0E8" alt="Vercel" /> <img src="https://img.shields.io/badge/Figma-110d0b?style=flat-square&logo=figma&logoColor=F6F0E8" alt="Figma" /></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,html,css,tailwind,sass,styledcomponents&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=threejs,blender,electron,jest,figma,git,github,vercel&theme=dark" />
+</p>
 
 ## ✦ WORKS
 
@@ -164,18 +202,6 @@ const oleksandr = {
 </table>
 
 <p align="center"><a href="https://portfolio-v3-blond-tau.vercel.app/#work"><b>✦ see them live on the portfolio ↗</b></a></p>
-
-## ✦ TOOLS I'VE SHIPPED WITH
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,html,css,tailwind&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=threejs,blender,sass,styledcomponents,prisma,mongodb,postgres,express&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=vite,webpack,git,github,vercel,figma&theme=dark" />
-</p>
-
-<p align="center"><sub>straight from my projects — how many shipped with each:</sub><br/>
-<code>Next.js ×7</code> <code>Clerk ×4</code> <code>Prisma ×3</code> <code>Expo ×3</code> <code>React ×2</code> <code>React Native ×2</code> <code>GSAP ×2</code> <code>Zustand ×2</code> <code>React Flow ×1</code> <code>Stripe ×1</code> <code>Three.js ×1</code> <code>TypeScript ×1</code> <code>TanStack Query ×1</code> <code>Stream ×1</code> <code>Sentry ×1</code> <code>React Three Fiber ×1</code> <code>Prismic ×1</code> <code>Matter.js ×1</code> <code>CSS tokens ×1</code> <code>Mapbox ×1</code> <code>NextAuth ×1</code> <code>Framer Motion ×1</code> <code>Reanimated ×1</code> <code>JavaScript ×1</code> <code>Node.js ×1</code> <code>WebSocket ×1</code>
-</p>
 
 ## ✦ FUEL THE SHADERS
 
