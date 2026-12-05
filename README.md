@@ -20,7 +20,7 @@
 ## ✦ ABOUT
 
 > **I'm Oleksandr, a frontend engineer.** I build interfaces people remember: fast, accessible, animated with intent — from pixel-perfect product UI to real-time 3D in the browser.
-> **10 shipped frontends, one rule: it has to feel right.**
+> **11 shipped frontends, one rule: it has to feel right.**
 
 ```ts
 const oleksandr = {
@@ -137,67 +137,76 @@ const oleksandr = {
       <code>Next.js 15</code> <code>React Flow</code> <code>Prisma</code> <code>Clerk</code> <code>Stripe</code><br/><br/><a href="https://github.com/Saniou/Fuzzie-saas-platform"><b>source ↗</b></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/Saniou/coach-ai"><img src="./assets/projects/coach-ai.webp" /></a>
+      <h4>SENSAI <sub>— AI Career Coach</sub></h4>
+      <sub>AI career coach: industry insights with salary charts, an ATS-ready resume builder with PDF export, tailored cover letters and scored mock-interview quizzes with performance tracking, all personalised by Gemini. Dark architectural UI over a live molecule-canvas background.</sub><br/><br/>
+      <code>Next.js 15</code> <code>Gemini AI</code> <code>Clerk</code> <code>Prisma</code> <code>shadcn/ui</code> <code>Recharts</code><br/><br/><a href="https://github.com/Saniou/coach-ai"><b>source ↗</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/Saniou/iris-neo"><img src="./assets/projects/iris-neo.webp" /></a>
       <h4>IRIS NEO <sub>— 3D Flora Archive</sub></h4>
       <sub>A library of cinematic 3D flowers. Each specimen is a live, orbitable Three.js bloom inside a sci-fi HUD dossier; the whole library is data-driven, so a new flower is one registry entry.</sub><br/><br/>
       <code>Next.js 15</code> <code>Three.js</code> <code>React 19</code> <code>TypeScript</code><br/><br/><a href="https://github.com/Saniou/iris-neo"><b>source ↗</b></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="./assets/projects/langup.webp" />
       <h4>LANGUP <sub>— Language Learning Platform</sub></h4>
       <sub>Multilingual learning platform with gamification and AI-generated lessons. A Turborepo monorepo with a Next.js web app and an Expo mobile app.</sub><br/><br/>
       <code>Next.js 16</code> <code>Expo</code> <code>Prisma</code> <code>Clerk</code> <code>TanStack Query</code><br/><br/><sub><i>private repo</i></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="./assets/projects/study-buddy.svg" />
       <h4>STUDYBUDDY <sub>— Mobile Study App</sub></h4>
       <sub>Expo study app with social sign-in, real-time chat and video calls, and error monitoring. API routes verify Clerk tokens before talking to Stream.</sub><br/><br/>
       <code>Expo 55</code> <code>React Native</code> <code>Clerk</code> <code>Stream</code> <code>Sentry</code><br/><br/><sub><i>private repo</i></sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/skate-ok"><img src="./assets/projects/sket-ok.webp" /></a>
       <h4>SKET-OK <sub>— Skate Shop & 3D Board Builder</sub></h4>
       <sub>Full skate e-commerce: a real-time 3D board builder with saved builds, cart and checkout, email-code sign-in, a map of skate spots, a staff POS terminal and an admin panel, in three languages.</sub><br/><br/>
       <code>Next.js 15</code> <code>React Three Fiber</code> <code>Prisma</code> <code>Leaflet</code> <code>GSAP</code> <code>Matter.js</code><br/><br/><a href="https://github.com/Saniou/skate-ok"><b>source ↗</b></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/NextJS-Margelo-Clone"><img src="./assets/projects/margelo.webp" /></a>
       <h4>MARGELO <sub>— Redesign Concept</sub></h4>
       <sub>Unofficial redesign concept of an engineering studio site: brand tokens, live GitHub star counts and a validated contact form.</sub><br/><br/>
       <code>Next.js 16</code> <code>React 19</code> <code>CSS tokens</code><br/><br/><a href="https://github.com/Saniou/NextJS-Margelo-Clone"><b>source ↗</b></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/Drive"><img src="./assets/projects/drive.webp" /></a>
       <h4>DRIVE <sub>— Ride-Hailing App</sub></h4>
       <sub>Movie-inspired ride booking: validated address autocomplete, live routes on Mapbox, ride selection and Clerk auth, all on one shared ride context.</sub><br/><br/>
       <code>Next.js 14</code> <code>Mapbox</code> <code>Clerk</code> <code>Prisma</code> <code>GSAP</code><br/><br/><a href="https://github.com/Saniou/Drive"><b>source ↗</b></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Saniou/Music-App"><img src="./assets/projects/music-app.webp" /></a>
       <h4>MUSIFY <sub>— Spotify Player</sub></h4>
       <sub>Spotify web player with NextAuth OAuth, synced lyrics, playback controls, playlist search and an album-cover timeline, built on the Spotify Web API.</sub><br/><br/>
       <code>Next.js 16</code> <code>NextAuth</code> <code>Zustand</code> <code>Framer Motion</code><br/><br/><a href="https://github.com/Saniou/Music-App"><b>source ↗</b></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="./assets/projects/lifequest.svg" />
       <h4>LIFEQUEST <sub>— Gamified Habits</sub></h4>
       <sub>Mobile app that turns real actions (workouts, water, reading) into XP, levels, quests and bosses. Offline-first.</sub><br/><br/>
       <code>Expo 54</code> <code>React Native</code> <code>Reanimated</code> <code>Zustand</code><br/><br/><sub><i>private repo</i></sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="./assets/projects/glyphfall.webp" />
       <h4>GLYPHFALL <sub>— ASCII MMO</sub></h4>
       <sub>Browser multiplayer game rendered entirely in ASCII, with a dependency-free Node.js WebSocket server.</sub><br/><br/>
       <code>JavaScript</code> <code>Node.js</code> <code>WebSocket</code><br/><br/><sub><i>private repo</i></sub>
     </td>
+    <td></td>
   </tr>
 </table>
 
